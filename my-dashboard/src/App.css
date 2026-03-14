@@ -1,0 +1,156 @@
+/* Global text color */
+body {
+  margin: 0;
+  background:rgb(163, 137, 127);
+  color: #1f2937;   /* dark readable text */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Headers */
+h1, h2, h3 {
+  font-weight: bold;
+  color: #111827;
+}
+
+/* Upload text */
+.upload {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Sidebar title */
+.sidebar h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Component list */
+li {
+  list-style: none;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #374151;
+}
+
+li:hover {
+  background: #f1f5f9;
+}
+
+li.active {
+  background: #dbeafe;
+  font-weight: bold;
+}
+
+
+/*  Header Title*/
+.header-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* Center whole page */
+.page {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Dashboard container */
+.dashboard {
+  width: 100%;
+  max-width: 1100px;
+  padding: 20px;
+}
+
+/* Upload button center */
+.upload {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+/* Viewer area */
+.viewer {
+  flex: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Sidebar list */
+li {
+  list-style: none;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+li:hover {
+  background: #f3f4f6;
+}
+
+/* Selected component */
+li.active {
+  background: #dbeafe;
+  font-weight: 500;
+}
+
+/* Diagram container */
+.viewer-container {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Zoom Controls */
+.controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+}
